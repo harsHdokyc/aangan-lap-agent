@@ -29,3 +29,11 @@ Source: hindi-reviewer paper review of v1.
 ## v5 — 2026-12-09
 Source: original company brief pasted into the workspace; check against section 4 (variables).
 - Prompt now names every variable from the brief (current_date, current_day, current_time, conversation_history, customer_utterance) and says how each is supplied on Retell. No rule changed.
+
+## v6 — 2026-12-09
+Source: second judge paper review (fresh context, real brief).
+- Added the "you said pre-approved, why rejected?" reply.
+- Read-backs can be folded into the next question; standalone read-back only when unclear or eligibility-deciding (less scripted).
+- Callback no longer says answers are kept (the next call starts fresh).
+- Male-form versions of the opening and pitch lines; "teen/tees" and "pandrah/pachaas" traps; existing loan with Aangan Capital itself counts as a transfer.
+- Not changed, kept as logged decisions: cash-then-deposited passes (D7), tenure re-ask before ending (D10), language switch (D11). Judge flagged these as stricter reading risks; see DECISIONS.md.

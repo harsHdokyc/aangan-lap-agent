@@ -16,3 +16,6 @@ Business rules from the brief are never changed. Each line below is a call we ha
 | D10 | Tenure outside 3 to 15 | Explain range, ask to pick within it; refusal ends the call | Mirrors the amount rule |
 | D11 | Customer cannot follow `language_to_speak` | Switch to the language they use | Better than a stuck call |
 | D12 | Hindi script | Roman Hinglish for v1; test Devanagari on the platform voice and keep what sounds better | PRD says test both |
+| D13 | Existing loan on this property is with Aangan Capital itself | Counts as transfer case | Brief: any existing loan on the property |
+| D14 | Customer asks why rejected after "pre-approved" pitch | One calm line: pre-approval depends on basic checks; end | Avoids arguing |
+| D15 | Callback taken mid-checklist | Answers are not carried over | Next call starts with empty history |
