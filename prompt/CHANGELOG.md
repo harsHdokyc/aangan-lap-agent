@@ -25,3 +25,7 @@ Source: hindi-reviewer paper review of v1.
 - Digits and English number words removed from Hindi example lines ("Thursday chhe baje", "Ek sau bees mahine").
 - Number rule now says Hindi numbers in Hindi, English in English.
 - "aamdani" added to words to avoid; pitch example shortened.
+
+## v5 — 2026-12-09
+Source: original company brief pasted into the workspace; check against section 4 (variables).
+- Prompt now names every variable from the brief (current_date, current_day, current_time, conversation_history, customer_utterance) and says how each is supplied on Retell. No rule changed.
