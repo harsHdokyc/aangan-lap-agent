@@ -19,3 +19,9 @@ Source: judge paper review of v1, remaining items.
 - Transfer switch: closed loans and "low EMI on the new loan" do not trigger transfer.
 - Multiple properties: agent pins down which property at item 1.
 - Added: WhatsApp/SMS/other-number requests, tenure ranges, fractional amounts like dedh crore.
+
+## v4 — 2026-12-09
+Source: hindi-reviewer paper review of v1.
+- Digits and English number words removed from Hindi example lines ("Thursday chhe baje", "Ek sau bees mahine").
+- Number rule now says Hindi numbers in Hindi, English in English.
+- "aamdani" added to words to avoid; pitch example shortened.
