@@ -11,3 +11,11 @@ Source: judge paper review of v1 (not a real test).
 - Busy customer now handled at any stage, not only in Stage 1 (before: mid-checklist "abhi busy hoon" would end the call with no callback).
 - Every failed rule is confirmed once before ending, with either/or questions instead of yes/no (before: "salary cash mein aati hai, bank mein nahi?" could be answered with an ambiguous "haan").
 - Item 5 asked in two turns, one question each.
+
+## v3 — 2026-12-09
+Source: judge paper review of v1, remaining items.
+- Rates: removed contradiction. Agent may repeat only figures present in the product facts; otherwise defers to the expert.
+- Customer corrections: latest answer wins and rules re-run.
+- Transfer switch: closed loans and "low EMI on the new loan" do not trigger transfer.
+- Multiple properties: agent pins down which property at item 1.
+- Added: WhatsApp/SMS/other-number requests, tenure ranges, fractional amounts like dedh crore.
